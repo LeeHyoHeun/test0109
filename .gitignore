@@ -1,1 +1,6 @@
-git test/test_22.py
+#macOS
+.DS_Store
+
+# ignore specific test
+git_test/test_22.py
+    
